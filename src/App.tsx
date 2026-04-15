@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import questIcon from './assets/quest_icon.png';
-import titleImage from './assets/Überschrift.png';
+import titleImage from './assets/title.png';
 import OrganizationForm from './components/OrganizationForm';
 import SupporterForm from './components/SupporterForm';
 import PublicLists from './components/PublicLists';
