@@ -1,0 +1,43 @@
+:root {
+  /* UI Colors */
+  --bg-color: #0b0c10;
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --accent-color: #66b2ff;
+  --error-color: #ff6b6b;
+  --success-color: #4caf50;
+
+  /* Apple Liquid Glassmorphism (No Darkening) */
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.3);
+  --glass-highlight: rgba(255, 255, 255, 0.2);
+  
+  /* Fonts */
+  --font-heading: 'Outfit', sans-serif;
+  --font-text: 'Inter', -apple-system, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  overscroll-behavior: none;
+}
+
+body {
+  font-family: var(--font-text);
+  color: var(--text-primary);
+  background-color: var(--bg-color);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Base button and input resets */
+button, input, select {
+  font-family: inherit;
+  color: inherit;
+}
