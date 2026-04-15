@@ -1,4 +1,5 @@
-import { useState, FormEvent } from 'react';
+import { useState } from 'react';
+import type { FormEvent } from 'react';
 import { useOrganizationRegistration } from '../hooks/useRegistration';
 import type { OrganizationType } from '../lib/types';
 import content from '../content';

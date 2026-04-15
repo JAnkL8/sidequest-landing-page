@@ -1,4 +1,4 @@
-import React, { useMemo, useState, useEffect, useRef } from 'react';
+import { useMemo, useState, useEffect, useRef } from 'react';
 import cloudAsset from '../assets/clouds-png-13370.png';
 
 export default function MapBackground({ onReady }: { onReady?: () => void }) {

@@ -12,7 +12,7 @@ import type {
 export async function fetchOrganizations(): Promise<InterestedOrganization[]> {
   const { data, error } = await supabase
     .from('interested_organizations')
-    .select('id, name, type, created_at')
+    .select('id, name, type, email, created_at')
     .order('created_at', { ascending: false });
 
   if (error) throw error;
@@ -22,7 +22,7 @@ export async function fetchOrganizations(): Promise<InterestedOrganization[]> {
 export async function fetchSupporters(): Promise<ProjectSupporter[]> {
   const { data, error } = await supabase
     .from('project_supporters')
-    .select('id, name, role, created_at')
+    .select('id, name, role, email, created_at')
     .order('created_at', { ascending: false });
 
   if (error) throw error;
